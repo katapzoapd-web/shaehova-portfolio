@@ -188,6 +188,35 @@ a {
     border-top: 0;
 }
 
+.about-heading-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.about-heading-row h2 {
+    min-width: 0;
+}
+
+.about-resume-link {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border: 1px solid #242424;
+    border-radius: 30px;
+    font-size: 12px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.about-resume-link:hover {
+    background: #242424;
+    color: #fff;
+}
+
 .section-number {
     font-size: 11px;
     letter-spacing: 2px;
@@ -476,6 +505,15 @@ footer {
         grid-template-columns: 1fr;
     }
 
+    .about-heading-row {
+        gap: 12px;
+    }
+
+    .about-resume-link {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
     .header {
         height: auto;
         min-height: 78px;
@@ -518,6 +556,20 @@ footer {
 @media (max-width: 360px) {
     .header-button {
         display: none;
+    }
+
+    .about-heading-row {
+        gap: 8px;
+    }
+
+    .about-heading-row h2 {
+        font-size: 28px;
+        letter-spacing: -1.5px;
+    }
+
+    .about-resume-link {
+        padding: 8px 10px;
+        font-size: 10px;
     }
 }
 
